@@ -1,8 +1,8 @@
 <h1 align="center">Naser Sadrmanesh</h1>
 
 <p align="center">
-  <strong>AI Product Engineer · Founder · Open-Source Builder</strong><br/>
-  <em>Turning AI into products people actually use.</em>
+  <strong>AI Engineer · Blockchain Specialist · Founder · Open-Source Builder</strong><br/>
+  <em>Turning AI and blockchain into products people actually use.</em>
 </p>
 
 <p align="center">
@@ -17,15 +17,16 @@
 
 ### About
 
-I'm an AI product engineer and founder who takes AI from idea to production. I work where models meet real users: shaping the product, designing the system, and shipping software that people rely on every day.
+I'm an AI engineer, blockchain specialist and founder who takes systems from idea to production. On the AI side I build agents, MCP servers, RAG and search evaluation tools. On the blockchain side I design blockchain and data-based economic systems: smart contracts, token economies and on-chain data tooling. I work where technology meets real users: shaping the product, designing the system, and shipping software that people rely on every day.
 
-My focus is simple: AI should be judged by the problems it solves, not by the demo it makes.
+My focus is simple and long term: technology should be judged by the problems it solves, not by the demo it makes.
 
 ### What I focus on
 
 - **AI & LLM products:** turning large language models into reliable, shipped products with clear user value
 - **Agentic workflows & developer tooling:** agents, skills, rules and context systems that make engineers and teams faster
 - **Strategy to production:** from product discovery and roadmap to architecture, launch and iteration
+- **Blockchain & digital economies:** blockchain and data-based economic systems, smart contracts (Solidity/EVM), tokenomics, DAO governance and on-chain analytics
 - **E-commerce & marketplaces:** search, discovery and recommendation for buyers and sellers
 - **Tech leadership & digital transformation:** helping teams and businesses adopt AI in ways that last
 - **Open source:** building in public and sharing the tools behind the products
@@ -47,7 +48,7 @@ Android apps published on Cafe Bazaar, including HameJoo and the Alwer marketpla
 
 | App | What it does | |
 | :--- | :--- | :---: |
-| **[HameJoo (همه‌جو)](https://cafebazaar.ir/app/com.hamejoo.app)** | Iran's classifieds search engine — homes, cars and more in one app. | [Cafe Bazaar](https://cafebazaar.ir/app/com.hamejoo.app) · [Website](https://hamejoo.ir) · [Chrome extension](https://chromewebstore.google.com/detail/hhchlcjldhlccicaaeiifmfdbacedhoi) |
+| **[HameJoo (همه جو)](https://cafebazaar.ir/app/com.hamejoo.app)** | Iran's classifieds search engine — homes, cars and more in one app. | [Cafe Bazaar](https://cafebazaar.ir/app/com.hamejoo.app) · [Website](https://hamejoo.ir) · [Chrome extension](https://chromewebstore.google.com/detail/hhchlcjldhlccicaaeiifmfdbacedhoi) |
 | **[AzadChi (آزادچی)](https://cafebazaar.ir/app/com.azadchi.app)** | Free marketplace for buying and selling free-zone plated cars in Kish, Qeshm, Aras, Maku, Arvand, Anzali, Chabahar and other free zones. | [Cafe Bazaar](https://cafebazaar.ir/app/com.azadchi.app) |
 | **[Alwer (آلور)](https://cafebazaar.ir/app/com.alwer.app)** | Iran’s needs marketplace: post a buy request, get price quotes, or list what you sell. | [Cafe Bazaar](https://cafebazaar.ir/app/com.alwer.app) · [Website](https://alwer.ir) |
 | **[AlwerYar (آلوریار)](https://cafebazaar.ir/app/com.alweryar.app)** | Alwer’s review partner app: assess listings and suggest a decision; final publish stays with Alwer. | [Cafe Bazaar](https://cafebazaar.ir/app/com.alweryar.app) · [Website](https://alweryar.ir) |
@@ -61,7 +62,19 @@ Published Chrome extensions for translation, DNS, and classifieds search.
 | :--- | :--- | :---: |
 | **[ziman-ai](https://github.com/sadrmanesh/ziman-ai)**<br/><a href="https://github.com/sadrmanesh/ziman-ai/releases"><img src="https://img.shields.io/github/v/release/sadrmanesh/ziman-ai?style=flat-square&label=release&color=0A66C2" alt="Latest release"/></a> | Kurdish (Sorani and Kurmanji) and multilingual translator for Chrome, with an offline phrasebook and optional AI translation. | [Docs](https://sadrmanesh.github.io/ziman-ai/) · [Chrome Web Store](https://chromewebstore.google.com/detail/ziman-ai-kurdish-translat/cjmmnobnimheoeeojobgfkgbdbohcjkn) |
 | **[chrome-dns-manager](https://github.com/sadrmanesh/chrome-dns-manager)**<br/><a href="https://github.com/sadrmanesh/chrome-dns-manager/releases"><img src="https://img.shields.io/github/v/release/sadrmanesh/chrome-dns-manager?style=flat-square&label=release&color=0A66C2" alt="Latest release"/></a> | Organizes DNS profiles and DNS-over-HTTPS templates for manual Chrome Secure DNS setup. | [Docs](https://sadrmanesh.github.io/chrome-dns-manager/) · [Chrome Web Store](https://chromewebstore.google.com/detail/dns-configuration-manager/opoejijmagmdeeobilcpjnllpmoklnlk) |
-| **[hamejoo-chrome](https://github.com/HameJoo/hamejoo-chrome)** | Official Chrome extension for HameJoo (همه‌جو): search Iranian classified ads and businesses from the toolbar, the hj address-bar keyword, or the right-click menu. | [Docs](https://hamejoo.github.io/hamejoo-chrome/) · [Chrome Web Store](https://chromewebstore.google.com/detail/hhchlcjldhlccicaaeiifmfdbacedhoi) · [Android app](https://cafebazaar.ir/app/com.hamejoo.app) |
+| **[hamejoo-chrome](https://github.com/HameJoo/hamejoo-chrome)** | Official Chrome extension for HameJoo (همه جو): search Iranian classified ads and businesses from the toolbar, the hj address-bar keyword, or the right-click menu. | [Docs](https://hamejoo.github.io/hamejoo-chrome/) · [Chrome Web Store](https://chromewebstore.google.com/detail/hhchlcjldhlccicaaeiifmfdbacedhoi) · [Android app](https://cafebazaar.ir/app/com.hamejoo.app) |
+
+### Blockchain tools
+
+Browser tools for on-chain data, wallets and smart contract review.
+
+| Project | What it does | |
+| :--- | :--- | :---: |
+| **Smart Contract Token Checker** | Multi-chain ERC20 inspector for Ethereum, Polygon and BSC: price, holders, contract details and security hints, processed client-side. | [Chrome Web Store](https://chromewebstore.google.com/detail/%F0%9F%94%8D-smart-contract-token-c/ejbaejkclnhnfoecongmdadhkpppaabm) |
+| **Ethereum Address Hover** | Detects Ethereum addresses on any page and shows token info on hover, without collecting data. | [Chrome Web Store](https://chromewebstore.google.com/detail/ethereum-address-hover-to/adgdmddhpcpmebaibjgpkibnbfdbmoak) |
+| **Ethereum & Bitcoin Transaction Notifier** | Real-time ETH and BTC transaction alerts in the browser, no sign-up, addresses stored locally. | [Chrome Web Store](https://chromewebstore.google.com/detail/ethereum-bitcoin-crypto-t/ajmjebdaemobbnlaedjbgleokcpmebjk) |
+| **Wallet Balance Viewer** | ETH, BTC and ERC20 balances with USD conversion, no tracking. | [Chrome Web Store](https://chromewebstore.google.com/detail/wallet-balance-viewer/npdekmlmfcggfabhibffcgbfbeidmfdi) |
+| **Crypto Price Ticker** | Live crypto and fiat prices with auto refresh and multiple data sources. | [Chrome Web Store](https://chromewebstore.google.com/detail/crypto-price-ticker/lpfchpfjflbfdfffjejngbpagdeddcpb) |
 
 ### Writing
 
@@ -94,6 +107,7 @@ Published Chrome extensions for translation, DNS, and classifieds search.
 **AI developer tools:** [AI coding agents](https://github.com/sadrmanesh/commerce-agent-skills "Used in commerce-agent-skills") · [Agent skills & rules](https://github.com/sadrmanesh/commerce-agent-skills "Used in commerce-agent-skills") · Prompt tooling · Observability (LangSmith, Langfuse)  
 **Languages:** [Python](https://github.com/sadrmanesh/persian-rag "Used in persian-rag") · [TypeScript](https://github.com/sadrmanesh/woocommerce-mcp "Used in woocommerce-mcp") · JavaScript · PHP · SQL  
 **Backend & APIs:** [Node.js](https://github.com/sadrmanesh/woocommerce-mcp "Used in woocommerce-mcp") · [FastAPI](https://github.com/sadrmanesh/persian-rag "Used in persian-rag") · Laravel · REST · GraphQL · WebSockets  
+**Blockchain & Web3:** Solidity · EVM · Ethereum · Polygon · BSC · Smart contracts · Tokenomics · DAO governance · Web3.js  
 **Frontend:** React · Next.js · Tailwind CSS  
 **Data:** [PostgreSQL](https://github.com/sadrmanesh/persian-rag "Used in persian-rag") · MySQL · Redis · MongoDB  
 **E-commerce:** [WooCommerce](https://github.com/sadrmanesh/woocommerce-mcp "Used in woocommerce-mcp") · [WordPress](https://github.com/sadrmanesh/woocommerce-mcp "Used in woocommerce-mcp") · [Payment integrations](https://github.com/sadrmanesh/commerce-agent-skills "Used in commerce-agent-skills") · [Marketplace search & recommendations](https://github.com/sadrmanesh/llm-search-eval "Used in llm-search-eval")  
@@ -101,9 +115,11 @@ Published Chrome extensions for translation, DNS, and classifieds search.
 
 ### Connect
 
+- Website: [mohammadnasser.com](https://mohammadnasser.com/fa)
 - LinkedIn: [in/sadrmanesh](https://www.linkedin.com/in/sadrmanesh)
 - X: [@nasersadrmanesh](https://x.com/nasersadrmanesh) · Instagram: [@nasersadrmanesh](https://www.instagram.com/nasersadrmanesh/) · Threads: [@nasersadrmanesh](https://www.threads.com/@nasersadrmanesh)
-- Writing: [Dev.to](https://dev.to/sadrmanesh)
+- Writing: [Dev.to](https://dev.to/sadrmanesh) · [Virgool](https://virgool.io/@sadrmanesh)
+- Telegram: [@nasersadrmanesh](https://t.me/nasersadrmanesh)
 - Hugging Face: [sadrmanesh](https://huggingface.co/sadrmanesh)
 - Mastodon: [@sadrmanesh@mastodon.social](https://mastodon.social/@sadrmanesh)
 - Research: [ORCID](https://orcid.org/0009-0005-3708-4142) · [Google Scholar](https://scholar.google.com/citations?user=0d5m-OoAAAAJ)
@@ -115,4 +131,4 @@ Published Chrome extensions for translation, DNS, and classifieds search.
   </picture>
 </p>
 
-<p align="center"><sub>ساختن محصول با هوش مصنوعی، برای آدم های واقعی.</sub></p>
+<p align="center"><sub>ساختن محصول با هوش مصنوعی و بلاکچین، برای آدم های واقعی.</sub></p>
