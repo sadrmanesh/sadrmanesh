@@ -117,7 +117,7 @@ Browser tools for on-chain data, wallets and smart contract review.
 
 - Website: [mohammadnasser.com](https://mohammadnasser.com/fa)
 - LinkedIn: [in/sadrmanesh](https://www.linkedin.com/in/sadrmanesh)
-- X: [@nasersadrmanesh](https://x.com/nasersadrmanesh) · Instagram: [@nasersadrmanesh](https://www.instagram.com/nasersadrmanesh/) · Threads: [@nasersadrmanesh](https://www.threads.com/@nasersadrmanesh)
+- X: [@nasersadrmanesh](https://x.com/nasersadrmanesh) · Instagram: [@naser.sadrmanesh](https://www.instagram.com/naser.sadrmanesh/) · Threads: [@naser.sadrmanesh](https://www.threads.com/@naser.sadrmanesh)
 - Writing: [Dev.to](https://dev.to/sadrmanesh) · [Virgool](https://virgool.io/@sadrmanesh)
 - Telegram: [@nasersadrmanesh](https://t.me/nasersadrmanesh)
 - Hugging Face: [sadrmanesh](https://huggingface.co/sadrmanesh)
