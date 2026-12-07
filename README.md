@@ -115,14 +115,16 @@ Browser tools for on-chain data, wallets and smart contract review.
 
 ### Connect
 
-- Website: [mohammadnasser.com](https://mohammadnasser.com/fa)
+- Website: [mohammadnasser.com](https://mohammadnasser.com)
+- GitHub: [sadrmanesh](https://github.com/sadrmanesh) · GitLab: [sadrmanesh](https://gitlab.com/sadrmanesh)
 - LinkedIn: [in/sadrmanesh](https://www.linkedin.com/in/sadrmanesh)
-- X: [@nasersadrmanesh](https://x.com/nasersadrmanesh) · Instagram: [@naser.sadrmanesh](https://www.instagram.com/naser.sadrmanesh/) · Threads: [@naser.sadrmanesh](https://www.threads.com/@naser.sadrmanesh)
+- X: [@nasersadrmanesh](https://x.com/nasersadrmanesh) · Instagram: [@naser.sadrmanesh](https://www.instagram.com/naser.sadrmanesh/) · Threads: [@naser.sadrmanesh](https://www.threads.com/@naser.sadrmanesh) · YouTube: [@sadrmanesh](https://www.youtube.com/@sadrmanesh)
+- Telegram channel: [@nasersadrmanesh](https://t.me/nasersadrmanesh) · Bot: [@sadrmaneshbot](https://t.me/sadrmaneshbot) · Chat: [@sadrmanesh](https://t.me/sadrmanesh)
+- WhatsApp: [wa.me/sadrmanesh](https://wa.me/sadrmanesh)
 - Writing: [Dev.to](https://dev.to/sadrmanesh) · [Virgool](https://virgool.io/@sadrmanesh)
-- Telegram: [@nasersadrmanesh](https://t.me/nasersadrmanesh)
 - Hugging Face: [sadrmanesh](https://huggingface.co/sadrmanesh)
 - Mastodon: [@sadrmanesh@mastodon.social](https://mastodon.social/@sadrmanesh)
-- Research: [ORCID](https://orcid.org/0009-0005-3708-4142) · [Google Scholar](https://scholar.google.com/citations?user=0d5m-OoAAAAJ)
+- Research: [ORCID](https://orcid.org/0009-0005-3708-4142) · [Google Scholar](https://scholar.google.com/citations?user=0d5m-OoAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Mohammad-Naser-Sadrmanesh) · [Academia.edu](https://bshams.academia.edu/sadrmanesh) · [Civilica](https://civilica.com/p/114389/)
 
 <p align="center">
   <picture>
