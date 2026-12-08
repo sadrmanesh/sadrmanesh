@@ -74,7 +74,9 @@ def spotlight(today):
 
 def writings():
     items = []
-    arts = get_json(f"https://dev.to/api/articles?username={USER}&per_page=5") or []
+    arts = get_json(f"https://dev.to/api/articles?username={USER}&per_page=5")
+    ok = isinstance(arts, list)
+    arts = arts or []
     for a in arts:
         items.append((a["published_at"][:10], a["title"], a["url"], "Dev.to"))
     try:
@@ -85,17 +87,31 @@ def writings():
     except Exception as e:
         print(f"warn: virgool: {e}", file=sys.stderr)
     items.sort(key=lambda x: x[0], reverse=True)
-    return [f"- {d} · [{clean(t)}]({u}) on {src}" for d, t, u, src in items[:4]]
+    return [f"- {d} · [{clean(t)}]({u}) on {src}" for d, t, u, src in items[:4]], ok
 
 
 def releases():
     out = []
+    failed = False
     for name in DATA["projects"]:
         r = get_json(f"https://api.github.com/repos/{USER}/{name}/releases/latest", gh_headers())
-        if r and r.get("tag_name"):
+        if not isinstance(r, dict) or "tag_name" not in r and "message" in r:
+            failed = True
+        if isinstance(r, dict) and r.get("tag_name"):
             out.append(((r.get("published_at") or "")[:10], name, r["tag_name"], r["html_url"]))
     out.sort(reverse=True)
-    return [f"- {d} · [{n} {t}]({u})" for d, n, t, u in out[:4]]
+    return [f"- {d} · [{n} {t}]({u})" for d, n, t, u in out[:4]], not failed
+
+
+def spotlight_line(today):
+    projects = DATA["projects"]
+    idx = (today - date.fromisoformat(DATA["course_start"])).days % len(projects)
+    name = projects[idx]
+    info = get_json(f"https://api.github.com/repos/{USER}/{name}", gh_headers())
+    ok = isinstance(info, dict) and "description" in info
+    desc = clean(info.get("description")) if ok else ""
+    desc = desc or "Open-source project."
+    return f"- **Project spotlight:** [{name}](https://github.com/{USER}/{name}): {desc}", ok
 
 
 def build(today):
@@ -103,17 +119,49 @@ def build(today):
     ls = lesson_section(today)
     if ls:
         parts.append(ls)
-    parts.append(spotlight(today))
-    w = writings()
+    sl, s_ok = spotlight_line(today)
+    parts.append(sl)
+    w, w_ok = writings()
     if w:
         parts += ["", "**Latest writings**", ""] + w
-    r = releases()
+    r, r_ok = releases()
     if r:
         parts += ["", "**Latest releases**", ""] + r
     parts += ["", f"<sub>Last updated {today.isoformat()}</sub>", END]
     text = "\n".join(parts)
     assert ZWNJ not in text
-    return text
+    return text, {"writings": w_ok, "releases": r_ok, "spotlight": s_ok}
+
+
+def keep_previous(section, readme, ok):
+    """If a source could not be fetched, keep that list from the previous section."""
+    prev = re.search(re.escape(START) + r".*?" + re.escape(END), readme, re.S)
+    if not prev:
+        return section
+
+    def block(text, heading):
+        m = re.search(r"\*\*" + heading + r"\*\*\n\n((?:- .*\n)+)", text)
+        return m.group(1) if m else None
+
+    for key, heading in (("writings", "Latest writings"), ("releases", "Latest releases")):
+        if ok.get(key):
+            continue
+        old = block(prev.group(0), heading)
+        if not old:
+            continue
+        cur = re.search(r"\*\*" + heading + r"\*\*\n\n((?:- .*\n)+)", section)
+        if cur:
+            section = section[:cur.start(1)] + old + section[cur.end(1):]
+        elif heading == "Latest releases" and "**Latest writings**" in section:
+            section = section.replace("\n<sub>Last updated", f"\n**{heading}**\n\n{old}\n<sub>Last updated", 1)
+        print(f"kept previous {heading.lower()} (source unavailable)")
+    if not ok.get("spotlight"):
+        cur = re.search(r"^- \*\*Project spotlight:\*\* \[([^\]]+)\].*$", section, re.M)
+        was = re.search(r"^- \*\*Project spotlight:\*\* \[([^\]]+)\].*$", prev.group(0), re.M)
+        if cur and was and cur.group(1) == was.group(1):
+            section = section[:cur.start()] + was.group(0) + section[cur.end():]
+            print("kept previous project spotlight (source unavailable)")
+    return section
 
 
 def apply(readme, section):
@@ -125,46 +173,57 @@ def apply(readme, section):
     return readme.rstrip("\n") + "\n\n" + section + "\n"
 
 
-def gitlab_update(section, today):
+def gitlab_update(section, today, ok):
     tok = os.environ.get("GITLAB_PUSH_TOKEN")
     if not tok:
         print("GitLab: no token configured, skipping")
         return
-    proj = urllib.parse.quote(f"{USER}/{USER}", safe="")
-    base = f"https://gitlab.com/api/v4/projects/{proj}"
-    h = {"PRIVATE-TOKEN": tok}
+    import base64, subprocess, tempfile
+    auth = base64.b64encode(f"oauth2:{tok}".encode()).decode()
+    git_env = {**os.environ,
+               "GIT_CONFIG_COUNT": "1",
+               "GIT_CONFIG_KEY_0": "http.https://gitlab.com/.extraheader",
+               "GIT_CONFIG_VALUE_0": f"AUTHORIZATION: basic {auth}",
+               "GIT_AUTHOR_NAME": AUTHOR_NAME, "GIT_AUTHOR_EMAIL": AUTHOR_EMAIL,
+               "GIT_COMMITTER_NAME": AUTHOR_NAME, "GIT_COMMITTER_EMAIL": AUTHOR_EMAIL}
+
+    def git(*args, cwd):
+        r = subprocess.run(["git", *args], cwd=cwd, env=git_env, capture_output=True, text=True)
+        if r.returncode != 0:
+            msg = (r.stderr or r.stdout).replace(tok, "***").replace(auth, "***")
+            raise RuntimeError(f"git {args[0]} failed: {msg.strip()[:300]}")
+        return r.stdout
+
     try:
-        cur = get(f"{base}/repository/files/README.md/raw?ref=main", h)
+        with tempfile.TemporaryDirectory() as d:
+            git("clone", "-q", "--branch", "main", f"https://gitlab.com/{USER}/{USER}.git", ".", cwd=d)
+            p = Path(d) / "README.md"
+            cur = p.read_text(encoding="utf-8")
+            new = apply(cur, keep_previous(section, cur, ok))
+            if new == cur:
+                print("GitLab: no changes")
+                return
+            p.write_text(new, encoding="utf-8")
+            git("add", "README.md", cwd=d)
+            git("commit", "-q", "-m", "Update daily lesson and latest writings", cwd=d)
+            git("push", "-q", "origin", "main", cwd=d)
+            print("GitLab: committed", git("rev-parse", "--short", "HEAD", cwd=d).strip())
     except Exception as e:
-        print(f"GitLab: cannot read README ({e}); check token", file=sys.stderr)
+        print(f"GitLab: {e}", file=sys.stderr)
         sys.exit(1)
-    new = apply(cur, section)
-    if new == cur:
-        print("GitLab: no changes")
-        return
-    body = json.dumps({
-        "branch": "main",
-        "commit_message": "Update daily lesson and latest writings",
-        "author_name": AUTHOR_NAME, "author_email": AUTHOR_EMAIL,
-        "actions": [{"action": "update", "file_path": "README.md", "content": new}],
-    }).encode()
-    req = urllib.request.Request(f"{base}/repository/commits", data=body, method="POST",
-                                 headers={**h, "Content-Type": "application/json", "User-Agent": "profile-readme"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        print("GitLab: committed", json.loads(r.read())["short_id"])
 
 
 def main():
     today = datetime.now(ZoneInfo("Asia/Tehran")).date()
     if os.environ.get("TODAY"):
         today = date.fromisoformat(os.environ["TODAY"])
-    section = build(today)
+    section, ok = build(today)
     p = ROOT / "README.md"
+    old = p.read_text(encoding="utf-8")
     if "--gitlab-only" not in sys.argv:
-        old = p.read_text(encoding="utf-8")
-        p.write_text(apply(old, section), encoding="utf-8")
+        p.write_text(apply(old, keep_previous(section, old, ok)), encoding="utf-8")
     if "--github-only" not in sys.argv:
-        gitlab_update(section, today)
+        gitlab_update(section, today, ok)
     print(section)
 
 
