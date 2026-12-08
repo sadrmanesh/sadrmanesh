@@ -76,6 +76,29 @@ Browser tools for on-chain data, wallets and smart contract review.
 | **Wallet Balance Viewer** | ETH, BTC and ERC20 balances with USD conversion, no tracking. | [Chrome Web Store](https://chromewebstore.google.com/detail/wallet-balance-viewer/npdekmlmfcggfabhibffcgbfbeidmfdi) |
 | **Crypto Price Ticker** | Live crypto and fiat prices with auto refresh and multiple data sources. | [Chrome Web Store](https://chromewebstore.google.com/detail/crypto-price-ticker/lpfchpfjflbfdfffjejngbpagdeddcpb) |
 
+<!-- DAILY:START -->
+### Today · 2026-12-08
+
+- **Blockchain in plain language, lesson 4 of 30:** [بلاک چیست](https://mohammadnasser.com/fa/learn/blockchain/4)
+- **Project spotlight:** [commerce-agent-skills](https://github.com/sadrmanesh/commerce-agent-skills): Agent Skills and rules for AI coding agents building e-commerce and marketplace products: WooCommerce, Shopify, payments, search, and RTL.
+
+**Latest writings**
+
+- 2026-11-04 · [A week of reader feedback: what changed in my four AI-for-commerce tools](https://dev.to/sadrmanesh/a-week-of-reader-feedback-what-changed-in-my-four-ai-for-commerce-tools-5aa1) on Dev.to
+- 2026-10-31 · [Safe write tools for agents: preview, confirm, audit, and stale previews in a WooCommerce MCP server](https://dev.to/sadrmanesh/safe-write-tools-for-agents-preview-confirm-audit-and-stale-previews-in-a-woocommerce-mcp-server-2c66) on Dev.to
+- 2026-10-31 · [Why RAG breaks on Persian text, and what I built to fix it: normalization, half-spaces, spelling variants, and a regression bench](https://dev.to/sadrmanesh/why-rag-breaks-on-persian-text-and-what-i-built-to-fix-it-normalization-half-spaces-spelling-2jgm) on Dev.to
+- 2026-10-31 · [Is your new search actually better? Label gaps, LLM judge panels, and paired statistics for offline search evaluation](https://dev.to/sadrmanesh/is-your-new-search-actually-better-label-gaps-llm-judge-panels-and-paired-statistics-for-offline-490p) on Dev.to
+
+**Latest releases**
+
+- 2026-11-09 · [ziman-ai v1.2.3](https://github.com/sadrmanesh/ziman-ai/releases/tag/v1.2.3)
+- 2026-11-04 · [persian-rag v0.5.0](https://github.com/sadrmanesh/persian-rag/releases/tag/v0.5.0)
+- 2026-11-04 · [commerce-agent-skills v0.3.3](https://github.com/sadrmanesh/commerce-agent-skills/releases/tag/v0.3.3)
+- 2026-10-31 · [woocommerce-mcp v0.6.0](https://github.com/sadrmanesh/woocommerce-mcp/releases/tag/v0.6.0)
+
+<sub>Last updated 2026-12-08</sub>
+<!-- DAILY:END -->
+
 ### Writing
 
 - [Statistical E-Commerce Search Evaluation with LLM Relevance Judge Panels and CI Quality Gates: A Technical Analysis of llm-search-eval v0.5.0](https://www.researchgate.net/publication/417864795_Statistical_E-Commerce_Search_Evaluation_with_LLM_Relevance_Judge_Panels_and_CI_Quality_Gates_A_Technical_Analysis_of_llm-search-eval_v050) on ResearchGate, 2026
