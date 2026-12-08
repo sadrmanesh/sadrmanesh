@@ -93,8 +93,8 @@ Browser tools for on-chain data, wallets and smart contract review.
 
 - 2026-11-09 · [ziman-ai v1.2.3](https://github.com/sadrmanesh/ziman-ai/releases/tag/v1.2.3)
 - 2026-11-04 · [persian-rag v0.5.0](https://github.com/sadrmanesh/persian-rag/releases/tag/v0.5.0)
+- 2026-11-04 · [llm-search-eval v0.5.0](https://github.com/sadrmanesh/llm-search-eval/releases/tag/v0.5.0)
 - 2026-11-04 · [commerce-agent-skills v0.3.3](https://github.com/sadrmanesh/commerce-agent-skills/releases/tag/v0.3.3)
-- 2026-10-31 · [woocommerce-mcp v0.6.0](https://github.com/sadrmanesh/woocommerce-mcp/releases/tag/v0.6.0)
 
 <sub>Last updated 2026-12-08</sub>
 <!-- DAILY:END -->
