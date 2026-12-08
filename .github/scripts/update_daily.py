@@ -63,6 +63,33 @@ def lesson_section(today):
     return f"- **Blockchain in plain language, {label}:** [{clean(lessons[n-1])}]({base}/{n})"
 
 
+def research_line(today):
+    """Today's article of the daily research series, only once it is live on the site."""
+    sources = [
+        "https://raw.githubusercontent.com/sadrmanesh/ai-blockchain-daily/main/today.json",
+        "https://mohammadnasser.com/daily/archive.json",
+    ]
+    for url in sources:
+        try:
+            data = json.loads(get(url, timeout=15))
+        except Exception as e:
+            print(f"warn: {url}: {e}", file=sys.stderr)
+            continue
+        if isinstance(data, dict) and "days" in data:
+            days = [d for d in data.get("days") or [] if d.get("date") == today.isoformat()]
+            data = days[0] if days else None
+        if not isinstance(data, dict) or data.get("date") != today.isoformat():
+            continue
+        title, url_en, url_fa = clean(data.get("title_en")), data.get("url_en"), data.get("url_fa")
+        if not (title and url_en):
+            continue
+        line = f"- **Research note, day {int(data['day'])} of 365:** [{title}]({url_en})"
+        if url_fa:
+            line += f" · [فارسی]({url_fa})"
+        return line
+    return None
+
+
 def spotlight(today):
     projects = DATA["projects"]
     idx = (today - date.fromisoformat(DATA["course_start"])).days % len(projects)
@@ -119,6 +146,13 @@ def build(today):
     ls = lesson_section(today)
     if ls:
         parts.append(ls)
+    try:
+        rl = research_line(today)
+    except Exception as e:
+        print(f"warn: research line: {e}", file=sys.stderr)
+        rl = None
+    if rl:
+        parts.append(rl)
     sl, s_ok = spotlight_line(today)
     parts.append(sl)
     w, w_ok = writings()
