@@ -77,10 +77,11 @@ Browser tools for on-chain data, wallets and smart contract review.
 | **Crypto Price Ticker** | Live crypto and fiat prices with auto refresh and multiple data sources. | [Chrome Web Store](https://chromewebstore.google.com/detail/crypto-price-ticker/lpfchpfjflbfdfffjejngbpagdeddcpb) |
 
 <!-- DAILY:START -->
-### Today · 2026-12-08
+### Today · 2026-12-09
 
-- **Blockchain in plain language, lesson 4 of 30:** [بلاک چیست](https://mohammadnasser.com/fa/learn/blockchain/4)
-- **Project spotlight:** [commerce-agent-skills](https://github.com/sadrmanesh/commerce-agent-skills): Agent Skills and rules for AI coding agents building e-commerce and marketplace products: WooCommerce, Shopify, payments, search, and RTL.
+- **Blockchain in plain language, lesson 5 of 30:** [تراکنش چیست](https://mohammadnasser.com/fa/learn/blockchain/5)
+- **Research note, day 2 of 365:** [FLP Impossibility, Partial Synchrony and the n ≥ 3f+1 Bound](https://mohammadnasser.com/en/daily/flp-impossibility-partial-synchrony-and-the-n-ge-3f-1-bound) · [فارسی](https://mohammadnasser.com/fa/daily/flp-impossibility-partial-synchrony-and-the-n-ge-3f-1-bound)
+- **Project spotlight:** [chrome-dns-manager](https://github.com/sadrmanesh/chrome-dns-manager): A Manifest V3 Chrome extension for organizing DNS profiles and DNS-over-HTTPS templates for manual setup.
 
 **Latest writings**
 
@@ -96,7 +97,7 @@ Browser tools for on-chain data, wallets and smart contract review.
 - 2026-11-04 · [llm-search-eval v0.5.0](https://github.com/sadrmanesh/llm-search-eval/releases/tag/v0.5.0)
 - 2026-11-04 · [commerce-agent-skills v0.3.3](https://github.com/sadrmanesh/commerce-agent-skills/releases/tag/v0.3.3)
 
-<sub>Last updated 2026-12-08</sub>
+<sub>Last updated 2026-12-09</sub>
 <!-- DAILY:END -->
 
 ### Writing
