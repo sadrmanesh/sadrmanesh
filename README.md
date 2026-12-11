@@ -77,11 +77,11 @@ Browser tools for on-chain data, wallets and smart contract review.
 | **Crypto Price Ticker** | Live crypto and fiat prices with auto refresh and multiple data sources. | [Chrome Web Store](https://chromewebstore.google.com/detail/crypto-price-ticker/lpfchpfjflbfdfffjejngbpagdeddcpb) |
 
 <!-- DAILY:START -->
-### Today · 2026-12-11
+### Today · 2026-12-12
 
-- **Blockchain in plain language, lesson 7 of 30:** [مرور هفته ۱: پایه های بلاکچین](https://mohammadnasser.com/fa/learn/blockchain/7)
-- **Research note, day 4 of 365:** [Byzantine Agreement: Lower Bounds on Rounds and Messages](https://mohammadnasser.com/en/daily/byzantine-agreement-lower-bounds-on-rounds-and-messages) · [فارسی](https://mohammadnasser.com/fa/daily/byzantine-agreement-lower-bounds-on-rounds-and-messages)
-- **Project spotlight:** [woocommerce-mcp](https://github.com/sadrmanesh/woocommerce-mcp): Model Context Protocol server for WooCommerce: multi-store, previewed safe writes, refunds, bulk pricing, and sales analytics.
+- **Blockchain in plain language, lesson 8 of 30:** [کیف پول و کلید](https://mohammadnasser.com/fa/learn/blockchain/8)
+- **Research note, day 5 of 365:** [zkML: Proving Neural Network Inference](https://mohammadnasser.com/en/daily/zkml-proving-neural-network-inference) · [فارسی](https://mohammadnasser.com/fa/daily/zkml-proving-neural-network-inference)
+- **Project spotlight:** [llm-search-eval](https://github.com/sadrmanesh/llm-search-eval): Evaluate e-commerce search with IR metrics and LLM judge panels: significance tests, cost budgets, an HTML dashboard, and a CI quality gate.
 
 **Latest writings**
 
@@ -97,7 +97,7 @@ Browser tools for on-chain data, wallets and smart contract review.
 - 2026-11-04 · [llm-search-eval v0.5.0](https://github.com/sadrmanesh/llm-search-eval/releases/tag/v0.5.0)
 - 2026-11-04 · [commerce-agent-skills v0.3.3](https://github.com/sadrmanesh/commerce-agent-skills/releases/tag/v0.3.3)
 
-<sub>Last updated 2026-12-11</sub>
+<sub>Last updated 2026-12-12</sub>
 <!-- DAILY:END -->
 
 ### Writing
