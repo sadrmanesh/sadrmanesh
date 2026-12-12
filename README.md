@@ -77,11 +77,11 @@ Browser tools for on-chain data, wallets and smart contract review.
 | **Crypto Price Ticker** | Live crypto and fiat prices with auto refresh and multiple data sources. | [Chrome Web Store](https://chromewebstore.google.com/detail/crypto-price-ticker/lpfchpfjflbfdfffjejngbpagdeddcpb) |
 
 <!-- DAILY:START -->
-### Today · 2026-12-12
+### Today · 2026-12-13
 
-- **Blockchain in plain language, lesson 8 of 30:** [کیف پول و کلید](https://mohammadnasser.com/fa/learn/blockchain/8)
-- **Research note, day 5 of 365:** [zkML: Proving Neural Network Inference](https://mohammadnasser.com/en/daily/zkml-proving-neural-network-inference) · [فارسی](https://mohammadnasser.com/fa/daily/zkml-proving-neural-network-inference)
-- **Project spotlight:** [llm-search-eval](https://github.com/sadrmanesh/llm-search-eval): Evaluate e-commerce search with IR metrics and LLM judge panels: significance tests, cost budgets, an HTML dashboard, and a CI quality gate.
+- **Blockchain in plain language, lesson 9 of 30:** [امضای دیجیتال](https://mohammadnasser.com/fa/learn/blockchain/9)
+- **Research note, day 6 of 365:** [In-Context Learning as Implicit Gradient Descent](https://mohammadnasser.com/en/daily/in-context-learning-as-implicit-gradient-descent) · [فارسی](https://mohammadnasser.com/fa/daily/in-context-learning-as-implicit-gradient-descent)
+- **Project spotlight:** [persian-rag](https://github.com/sadrmanesh/persian-rag): Persian-first RAG toolkit for Python: Farsi normalization, PDF and DOCX loading, hybrid retrieval, reranking, vector stores, and evaluation.
 
 **Latest writings**
 
@@ -97,7 +97,7 @@ Browser tools for on-chain data, wallets and smart contract review.
 - 2026-11-04 · [llm-search-eval v0.5.0](https://github.com/sadrmanesh/llm-search-eval/releases/tag/v0.5.0)
 - 2026-11-04 · [commerce-agent-skills v0.3.3](https://github.com/sadrmanesh/commerce-agent-skills/releases/tag/v0.3.3)
 
-<sub>Last updated 2026-12-12</sub>
+<sub>Last updated 2026-12-13</sub>
 <!-- DAILY:END -->
 
 ### Writing
