@@ -77,11 +77,11 @@ Browser tools for on-chain data, wallets and smart contract review.
 | **Crypto Price Ticker** | Live crypto and fiat prices with auto refresh and multiple data sources. | [Chrome Web Store](https://chromewebstore.google.com/detail/crypto-price-ticker/lpfchpfjflbfdfffjejngbpagdeddcpb) |
 
 <!-- DAILY:START -->
-### Today · 2026-12-16
+### Today · 2026-12-17
 
-- **Blockchain in plain language, lesson 12 of 30:** [اثبات سهام (PoS)](https://mohammadnasser.com/fa/learn/blockchain/12)
-- **Research note, day 9 of 365:** [Randomized Asynchronous Consensus and Common Coins](https://mohammadnasser.com/en/daily/randomized-asynchronous-consensus-and-common-coins) · [فارسی](https://mohammadnasser.com/fa/daily/randomized-asynchronous-consensus-and-common-coins)
-- **Project spotlight:** [ziman-ai](https://github.com/sadrmanesh/ziman-ai): Kurdish (Sorani & Kurmanji) and multilingual translator for Chrome, with an offline phrasebook and optional AI translation.
+- **Blockchain in plain language, lesson 13 of 30:** [کارمزد و ازدحام شبکه](https://mohammadnasser.com/fa/learn/blockchain/13)
+- **Research note, day 10 of 365:** [Transient In-Context Learning and Data-Distribution Dependence](https://mohammadnasser.com/en/daily/transient-in-context-learning-and-data-distribution-dependence) · [فارسی](https://mohammadnasser.com/fa/daily/transient-in-context-learning-and-data-distribution-dependence)
+- **Project spotlight:** [woocommerce-mcp](https://github.com/sadrmanesh/woocommerce-mcp): Model Context Protocol server for WooCommerce: multi-store, previewed safe writes, refunds, bulk pricing, and sales analytics.
 
 **Latest writings**
 
@@ -97,7 +97,7 @@ Browser tools for on-chain data, wallets and smart contract review.
 - 2026-11-04 · [llm-search-eval v0.5.0](https://github.com/sadrmanesh/llm-search-eval/releases/tag/v0.5.0)
 - 2026-11-04 · [commerce-agent-skills v0.3.3](https://github.com/sadrmanesh/commerce-agent-skills/releases/tag/v0.3.3)
 
-<sub>Last updated 2026-12-16</sub>
+<sub>Last updated 2026-12-17</sub>
 <!-- DAILY:END -->
 
 ### Writing
