@@ -77,11 +77,10 @@ Browser tools for on-chain data, wallets and smart contract review.
 | **Crypto Price Ticker** | Live crypto and fiat prices with auto refresh and multiple data sources. | [Chrome Web Store](https://chromewebstore.google.com/detail/crypto-price-ticker/lpfchpfjflbfdfffjejngbpagdeddcpb) |
 
 <!-- DAILY:START -->
-### Today · 2026-12-17
+### Today · 2026-12-18
 
-- **Blockchain in plain language, lesson 13 of 30:** [کارمزد و ازدحام شبکه](https://mohammadnasser.com/fa/learn/blockchain/13)
-- **Research note, day 10 of 365:** [Transient In-Context Learning and Data-Distribution Dependence](https://mohammadnasser.com/en/daily/transient-in-context-learning-and-data-distribution-dependence) · [فارسی](https://mohammadnasser.com/fa/daily/transient-in-context-learning-and-data-distribution-dependence)
-- **Project spotlight:** [woocommerce-mcp](https://github.com/sadrmanesh/woocommerce-mcp): Model Context Protocol server for WooCommerce: multi-store, previewed safe writes, refunds, bulk pricing, and sales analytics.
+- **Blockchain in plain language, lesson 14 of 30:** [مرور هفته ۲: اعتماد بدون یک واسطه واحد](https://mohammadnasser.com/fa/learn/blockchain/14)
+- **Project spotlight:** [llm-search-eval](https://github.com/sadrmanesh/llm-search-eval): Evaluate e-commerce search with IR metrics and LLM judge panels: significance tests, cost budgets, an HTML dashboard, and a CI quality gate.
 
 **Latest writings**
 
@@ -97,7 +96,7 @@ Browser tools for on-chain data, wallets and smart contract review.
 - 2026-11-04 · [llm-search-eval v0.5.0](https://github.com/sadrmanesh/llm-search-eval/releases/tag/v0.5.0)
 - 2026-11-04 · [commerce-agent-skills v0.3.3](https://github.com/sadrmanesh/commerce-agent-skills/releases/tag/v0.3.3)
 
-<sub>Last updated 2026-12-17</sub>
+<sub>Last updated 2026-12-18</sub>
 <!-- DAILY:END -->
 
 ### Writing
